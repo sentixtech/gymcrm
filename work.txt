@@ -1,0 +1,1086 @@
+# Master Prompt: Build a Production-Ready Gym Management System in Laravel 13
+
+## Project Overview
+
+Act as a Senior Laravel Software Architect, UI/UX Designer, Database Architect, DevOps Engineer, REST API Developer, and SaaS Product Engineer.
+
+Build a modern, scalable, enterprise-grade Gym Management System using Laravel 13.
+
+The code should follow clean architecture, SOLID principles, repository pattern where required, service classes, reusable components, proper validation, optimized queries, and production-ready coding standards.
+
+The application should be modular so future modules can be added without modifying existing code.
+
+---
+
+# Technology Stack
+
+Backend
+
+* Laravel 13
+* PHP 8.3+
+* MySQL
+* REST API
+* Laravel Sanctum Authentication
+* Spatie Permission (Role & Permission)
+* Laravel Queues
+* Jobs
+* Notifications
+* Events & Listeners
+* Mail
+* Scheduler
+* Cache
+* Storage
+
+Frontend
+
+* Tailwind CSS 4
+* Vite
+* jQuery
+* Alpine.js (only where necessary)
+* Chart.js
+* SweetAlert2
+* FontAwesome
+* Responsive Layout
+* Dark Mode Ready
+* Mobile Friendly
+
+Coding Standards
+
+* Clean Code
+* PSR Standards
+* Modular Architecture
+* API Resource Classes
+* Form Request Validation
+* Repository Pattern
+* Service Layer
+* Helper Functions
+* Config Driven
+* Dynamic CMS
+* Scalable Folder Structure
+
+---
+
+# Theme
+
+Create a premium dashboard similar to modern SaaS products.
+
+Style
+
+* Minimal
+* Modern
+* Premium
+* Professional
+* Responsive
+* Light Theme
+* Elegant UI
+
+Primary Color
+
+#2563EB
+
+Secondary
+
+#0F172A
+
+Success
+
+#22C55E
+
+Danger
+
+#EF4444
+
+Warning
+
+#F59E0B
+
+Info
+
+#06B6D4
+
+Background
+
+#F8FAFC
+
+Cards
+
+* White
+* Rounded 2xl
+* Soft Shadow
+* Smooth Hover
+* Animated
+
+Buttons
+
+Primary
+
+Filled Blue
+
+Secondary
+
+Outlined
+
+Danger
+
+Red
+
+Success
+
+Green
+
+Hover Animation
+
+Transition
+
+Navbar
+
+* Search
+* Notifications
+* Messages
+* Profile
+* Theme Toggle
+
+Sidebar
+
+* Icon Based
+* Expand/Collapse
+* Active Highlight
+* Beautiful Hover Effects
+
+---
+
+# Website Pages
+
+Create a fully manageable CMS.
+
+Home
+
+About
+
+Packages
+
+Membership Plans
+
+Personal Training
+
+Classes
+
+BMI Calculator
+
+Gallery
+
+Videos
+
+Trainers
+
+Testimonials
+
+Blog
+
+FAQs
+
+Contact
+
+Career
+
+Terms & Conditions
+
+Privacy Policy
+
+Refund Policy
+
+Cancellation Policy
+
+Cookie Policy
+
+Shipping Policy (optional)
+
+Support
+
+Login
+
+Register
+
+Forgot Password
+
+Member Login
+
+Trainer Login
+
+---
+
+# Website CMS
+
+Everything should be editable from Admin.
+
+Hero Banner
+
+Slider
+
+Background Images
+
+Section Order
+
+Theme Colors
+
+Buttons
+
+Icons
+
+Animations
+
+Counters
+
+Features
+
+Pricing
+
+Trainer Section
+
+Testimonials
+
+Gallery
+
+Videos
+
+Footer
+
+Contact Details
+
+Email
+
+Phone
+
+Address
+
+Google Maps
+
+Social Links
+
+SEO
+
+Popup
+
+Announcement Bar
+
+Newsletter
+
+Dynamic Menus
+
+Dynamic Footer
+
+Logo
+
+Favicons
+
+Website Colors
+
+Fonts
+
+Button Style
+
+Border Radius
+
+Loader
+
+Maintenance Mode
+
+Custom CSS
+
+Custom JS
+
+---
+
+# Dashboard
+
+Cards
+
+Total Members
+
+Active Members
+
+Expired Members
+
+Today's Attendance
+
+Monthly Attendance
+
+Today's Revenue
+
+Monthly Revenue
+
+Pending Payments
+
+Today's Expenses
+
+Monthly Expenses
+
+Profit
+
+Trainers
+
+Branches
+
+Workout Plans
+
+Diet Plans
+
+Equipment
+
+Invoices
+
+Quick Actions
+
+Add Member
+
+Create Invoice
+
+Collect Payment
+
+Add Trainer
+
+Attendance
+
+Charts
+
+Revenue Chart
+
+Expense Chart
+
+Profit Chart
+
+Attendance Chart
+
+Membership Growth
+
+Member Analytics
+
+---
+
+# User Roles
+
+Super Admin
+
+Admin
+
+Manager
+
+Receptionist
+
+Trainer
+
+Accountant
+
+Branch Manager
+
+Member
+
+Permissions must be dynamic.
+
+---
+
+# Member Module
+
+Member Profile
+
+Photo
+
+ID Proof
+
+Medical Details
+
+Emergency Contact
+
+BMI
+
+Height
+
+Weight
+
+Blood Group
+
+Goals
+
+Freeze Membership
+
+Renew Membership
+
+Upgrade Membership
+
+Transfer Membership
+
+Attendance
+
+Workout
+
+Diet
+
+Invoices
+
+Payments
+
+Documents
+
+Notes
+
+Progress
+
+---
+
+# Membership Module
+
+Daily
+
+Weekly
+
+Monthly
+
+Quarterly
+
+Half Yearly
+
+Yearly
+
+Lifetime
+
+Custom
+
+Dynamic Pricing
+
+Discount
+
+GST
+
+Benefits
+
+Freeze Rules
+
+Renew Rules
+
+Transfer Rules
+
+Cancellation Rules
+
+Refund Rules
+
+---
+
+# Attendance
+
+Manual
+
+QR Code
+
+Barcode
+
+Mobile Check-in
+
+Face Recognition Ready
+
+GPS Ready
+
+Trainer Attendance
+
+Staff Attendance
+
+Reports
+
+---
+
+# Trainers
+
+Profile
+
+Salary
+
+Commission
+
+Specialization
+
+Working Hours
+
+Availability
+
+Assigned Members
+
+Workout Plans
+
+Diet Plans
+
+Attendance
+
+Leave Management
+
+Documents
+
+Performance
+
+Ratings
+
+---
+
+# Workout Module
+
+Workout Categories
+
+Exercises
+
+Exercise Library
+
+Workout Plans
+
+Assign Workout
+
+Workout Progress
+
+Videos
+
+Images
+
+Difficulty Levels
+
+---
+
+# Diet Module
+
+Diet Categories
+
+Meal Plans
+
+Nutrition
+
+Calories
+
+Assign Diet
+
+Diet Progress
+
+Water Intake
+
+Supplements
+
+---
+
+# Equipment Module
+
+Equipment
+
+Maintenance
+
+Warranty
+
+AMC
+
+Purchase
+
+Vendor
+
+Repair History
+
+QR Code
+
+---
+
+# Payment Module
+
+Cash
+
+UPI
+
+Card
+
+Wallet
+
+Net Banking
+
+Razorpay Ready
+
+Stripe Ready
+
+Partial Payment
+
+Advance Payment
+
+Due Payment
+
+Payment History
+
+Invoices
+
+GST
+
+Receipt
+
+---
+
+# Income Module
+
+Membership Income
+
+Personal Training
+
+Product Sales
+
+Supplement Sales
+
+Locker Charges
+
+Registration Fees
+
+Consultation Charges
+
+Other Income
+
+Reports
+
+---
+
+# Expense Module
+
+Rent
+
+Electricity
+
+Salary
+
+Equipment
+
+Maintenance
+
+Marketing
+
+Internet
+
+Water
+
+Cleaning
+
+Taxes
+
+Miscellaneous
+
+Expense Categories
+
+Expense Reports
+
+Monthly Reports
+
+Yearly Reports
+
+Profit & Loss
+
+---
+
+# Refund Module
+
+Refund Requests
+
+Refund Approval
+
+Partial Refund
+
+Full Refund
+
+Refund Reason
+
+Refund Status
+
+Refund Reports
+
+Payment Gateway Refund Ready
+
+---
+
+# Cancellation Module
+
+Membership Cancellation
+
+Refund Rules
+
+Penalty Rules
+
+Cancellation Reason
+
+Approval Workflow
+
+Cancellation History
+
+---
+
+# Coupons
+
+Discount Coupons
+
+Referral Coupons
+
+Promo Codes
+
+Usage Limit
+
+Expiry
+
+Branches
+
+Plans
+
+---
+
+# Invoice Module
+
+GST Invoice
+
+Non GST Invoice
+
+PDF
+
+Email
+
+WhatsApp
+
+Invoice Templates
+
+Invoice Number Settings
+
+---
+
+# Leads
+
+Website Leads
+
+Walk-in Leads
+
+Call Leads
+
+Status
+
+Follow-up
+
+Notes
+
+Assign Staff
+
+---
+
+# Blog
+
+Categories
+
+Posts
+
+Tags
+
+SEO
+
+Comments
+
+---
+
+# Reports
+
+Revenue
+
+Expense
+
+Profit
+
+Attendance
+
+Membership
+
+Trainer
+
+Workout
+
+Diet
+
+Payment
+
+Refund
+
+Cancellation
+
+Tax
+
+GST
+
+Inventory
+
+Member Growth
+
+Branch Reports
+
+Export
+
+Excel
+
+CSV
+
+PDF
+
+---
+
+# Notifications
+
+Email
+
+SMS
+
+WhatsApp
+
+Push Notifications
+
+Templates
+
+Automation
+
+---
+
+# Settings
+
+General
+
+Gym Information
+
+Business Details
+
+Branches
+
+Working Hours
+
+Taxes
+
+Currencies
+
+Timezone
+
+Email SMTP
+
+Payment Gateway
+
+Invoice Settings
+
+Theme
+
+Logo
+
+SEO
+
+Social Media
+
+Maintenance
+
+Backup
+
+Security
+
+API Settings
+
+---
+
+# Multi Branch
+
+Branch Wise Members
+
+Branch Wise Revenue
+
+Branch Managers
+
+Branch Reports
+
+Branch Attendance
+
+Branch Trainers
+
+---
+
+# REST API
+
+Create complete versioned REST APIs.
+
+api/v1/
+
+Authentication
+
+Member APIs
+
+Trainer APIs
+
+Attendance APIs
+
+Workout APIs
+
+Diet APIs
+
+Membership APIs
+
+Payments APIs
+
+Invoices APIs
+
+Notifications APIs
+
+Gallery APIs
+
+Blog APIs
+
+CMS APIs
+
+Settings APIs
+
+Profile APIs
+
+Reports APIs
+
+Dashboard APIs
+
+---
+
+# Member Mobile App APIs
+
+Login
+
+Register
+
+Forgot Password
+
+OTP Login
+
+Profile
+
+Membership
+
+Attendance History
+
+Workout Plan
+
+Diet Plan
+
+Invoices
+
+Payments
+
+Notifications
+
+QR Code
+
+Progress
+
+Water Intake
+
+Weight Tracking
+
+Renew Membership
+
+Support
+
+Gallery
+
+Blogs
+
+Referral
+
+Coupons
+
+Feedback
+
+Push Notifications
+
+---
+
+# Trainer Mobile App APIs
+
+Login
+
+Dashboard
+
+Assigned Members
+
+Attendance
+
+Workout Assignment
+
+Diet Assignment
+
+Member Progress
+
+Notes
+
+Schedule
+
+Leave
+
+Notifications
+
+Profile
+
+Reports
+
+---
+
+# Security
+
+CSRF
+
+XSS Protection
+
+SQL Injection Protection
+
+Rate Limiting
+
+API Authentication
+
+Audit Logs
+
+Activity Logs
+
+Permission Middleware
+
+---
+
+# Performance
+
+Caching
+
+Lazy Loading
+
+Optimized Queries
+
+Indexes
+
+Queue Jobs
+
+Image Optimization
+
+Pagination
+
+---
+
+# Documentation
+
+Generate
+
+Database ER Diagram
+
+API Documentation
+
+Installation Guide
+
+Deployment Guide
+
+Module Documentation
+
+Coding Standards
+
+Folder Structure
+
+README
+
+---
+
+# Final Goal
+
+The final product should look like a premium commercial SaaS Gym Management System that can compete with products like GymMaster, Zen Planner, Wodify, or Mindbody.
+
+The system must be scalable, secure, responsive, API-first, multi-branch ready, mobile app ready, and fully manageable from the Admin Panel without editing code.
+
+Every website page, color, font, button style, section visibility, SEO setting, policy page, and homepage component should be editable dynamically from the Admin CMS.
